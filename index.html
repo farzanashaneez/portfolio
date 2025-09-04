@@ -50,6 +50,9 @@
         <a href="#projects" class="btn btn-primary">View My Work</a>
         <a href="#contact" class="btn btn-outline">Contact Me</a>
       </div>
+      <div class="hero-download">
+        <a href="./assets/files/Farzana_Shaneez_CV.pdf" download class="btn btn-download">Download CV</a>
+      </div>
     </div>
   </section>
 
@@ -78,10 +81,10 @@
               experience.
             </p>
             <div class="about-links">
-              <a href="https://github.com/yourusername" target="_blank">
+              <a href="https://github.com/farzanashaneez" target="_blank">
                 <i class="fab fa-github"></i> GitHub
               </a>
-              <a href="https://linkedin.com/in/yourusername" target="_blank">
+              <a href="https://www.linkedin.com/in/farzana-shaneez-4792b7107/" target="_blank">
                 <i class="fab fa-linkedin"></i> LinkedIn
               </a>
             </div>
@@ -226,12 +229,12 @@
 
         <div class="experience-card">
           <div class="experience-header">
-            <div class="company-logo">Falcon Point, UAE</div>
+            <div class="company-logo"><img src="./assets/images/falconpoint.jpeg" alt=""></div>
             <div class="experience-info">
               <div class="company-name">Falcon Point, UAE</div>
               <div class="position-date">
                 <div class="position">iOS Application Developer</div>
-                <div class="date">Jan 2017 </div>
+                <div class="date">Jan 2015 </div>
               </div>
             </div>
           </div>
@@ -247,20 +250,20 @@
 
         <div class="experience-card">
           <div class="experience-header">
-            <div class="company-logo">FL</div>
+            <div class="company-logo"><img src="./assets/images/falconpoint.jpeg" alt=""></div>
             <div class="experience-info">
-              <div class="company-name">Freelance iOS Projects</div>
+              <div class="company-name">Mobytz,Ernakulam</div>
               <div class="position-date">
-                <div class="position">iOS Developer</div>
-                <div class="date">Jan 2017 </div>
+                <div class="position">iOS Application Developer</div>
+                <div class="date">Jan 2014 </div>
               </div>
             </div>
           </div>
           <div class="experience-details">
             <ul>
-              <li>Designed and developed custom e-commerce iOS apps tailored for individual client needs.</li>
-              <li>Created user-friendly interfaces with smooth navigation and enhanced shopping experiences.</li>
-              <li>Maintained ongoing client relationships for app updates and feature enhancements.</li>
+              <li>Built native iOS applications using Objective-C and the UIKit framework.</li>
+              <li>Developed responsive UI designs compatible with various iOS devices and versions.</li>
+              <li>Integrated RESTful APIs for smooth data communication with backend systems.</li>
             </ul>
           </div>
         </div>
@@ -270,6 +273,7 @@
   </section>
 
   <!-- Projects Section -->
+
   <section id="projects" class="section projects">
     <div class="container">
       <h2 class="section-title">Featured Projects</h2>
@@ -277,26 +281,57 @@
 
         <div class="project-card">
           <div class="project-image">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">CommunityConnect - Real time web Application</h3>
+            <p class="project-description">
+              A comprehensive web application for residential communities with social interaction, service management, and hall booking capabilities. Features real-time chat, QR code generation for events, and integrated payment processing.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">React 18</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Socket.io</span>
+              <span class="tech-tag">Stripe API</span>
+              <span class="tech-tag">Material UI</span>
+              <span class="tech-tag">Redux Toolkit</span>
+            </div>
+            <div class="project-links">
+              <a href="https://farzanashaneez.github.io" class="project-link">
+                <i class="fab fa-github"></i> Code
+              </a>
+              <a href="https://github.com/farzanashaneez/CommunityConnect" class="project-link">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
             <i class="fas fa-shopping-cart"></i>
           </div>
           <div class="project-content">
-            <h3 class="project-title">E-Commerce Platform</h3>
+            <h3 class="project-title">SheShop - E-commerce Platform</h3>
             <p class="project-description">
-              A full-featured e-commerce platform with user authentication, product catalog, shopping cart, and payment
-              integration. Built with modern web technologies for optimal performance.
+              A full-featured e-commerce platform specializing in beauty products with comprehensive product management, order processing, automated PDF invoice generation, and advanced wallet system for store credit and refunds.
+              <br/> <br/> <br/> 
             </p>
             <div class="project-tech">
-              <span class="tech-tag">React</span>
               <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
               <span class="tech-tag">MongoDB</span>
-              <span class="tech-tag">Express</span>
+              <span class="tech-tag">EJS</span>
+              <span class="tech-tag">Bootstrap</span>
               <span class="tech-tag">Stripe API</span>
             </div>
             <div class="project-links">
-              <a href="#" class="project-link">
+              <a href="https://www.sheshop.mooo.com/home" class="project-link">
                 <i class="fab fa-github"></i> Code
               </a>
-              <a href="#" class="project-link">
+              <a href="https://github.com/farzanashaneez/sheshop" class="project-link">
                 <i class="fas fa-external-link-alt"></i> Live Demo
               </a>
             </div>
@@ -305,138 +340,110 @@
 
         <div class="project-card">
           <div class="project-image">
-            <i class="fas fa-tasks"></i>
+            <i class="fas fa-id-card"></i>
           </div>
           <div class="project-content">
-            <h3 class="project-title">Task Management App</h3>
+            <h3 class="project-title">Aadhaar OCR System</h3>
             <p class="project-description">
-              A collaborative task management application with real-time updates, drag-and-drop functionality, and team
-              collaboration features. Perfect for agile development teams.
-            </p>
-            <div class="project-tech">
-              <span class="tech-tag">React</span>
-              <span class="tech-tag">Socket.io</span>
-              <span class="tech-tag">Node.js</span>
-              <span class="tech-tag">PostgreSQL</span>
-              <span class="tech-tag">JWT</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link">
-                <i class="fab fa-github"></i> Code
-              </a>
-              <a href="#" class="project-link">
-                <i class="fas fa-external-link-alt"></i> Live Demo
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-image">
-            <i class="fas fa-chart-bar"></i>
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">Analytics Dashboard</h3>
-            <p class="project-description">
-              A comprehensive analytics dashboard with interactive charts, real-time data visualization, and
-              customizable reporting features for business intelligence.
-            </p>
-            <div class="project-tech">
-              <span class="tech-tag">React</span>
-              <span class="tech-tag">D3.js</span>
-              <span class="tech-tag">Chart.js</span>
-              <span class="tech-tag">Node.js</span>
-              <span class="tech-tag">MongoDB</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link">
-                <i class="fab fa-github"></i> Code
-              </a>
-              <a href="#" class="project-link">
-                <i class="fas fa-external-link-alt"></i> Live Demo
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-image">
-            <i class="fas fa-blog"></i>
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">Personal Blog Platform</h3>
-            <p class="project-description">
-              A modern blogging platform with rich text editor, comment system, user profiles, and SEO optimization.
-              Features dark/light theme toggle and responsive design.
-            </p>
-            <div class="project-tech">
-              <span class="tech-tag">React</span>
-              <span class="tech-tag">Next.js</span>
-              <span class="tech-tag">Prisma</span>
-              <span class="tech-tag">PostgreSQL</span>
-              <span class="tech-tag">Tailwind CSS</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link">
-                <i class="fab fa-github"></i> Code
-              </a>
-              <a href="#" class="project-link">
-                <i class="fas fa-external-link-alt"></i> Live Demo
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-image">
-            <i class="fas fa-calendar-alt"></i>
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">Event Booking System</h3>
-            <p class="project-description">
-              A comprehensive event booking and management system with calendar integration, payment processing, email
-              notifications, and admin dashboard.
+              A secure web-based OCR application that extracts text from Aadhaar card images with advanced image processing for enhanced accuracy. Features comprehensive security with input validation and CORS configuration.
+             
             </p>
             <div class="project-tech">
               <span class="tech-tag">React</span>
               <span class="tech-tag">Node.js</span>
               <span class="tech-tag">Express</span>
-              <span class="tech-tag">MongoDB</span>
-              <span class="tech-tag">PayPal API</span>
+              <span class="tech-tag">Tesseract.js</span>
+              <span class="tech-tag">Material UI</span>
+              <span class="tech-tag">Sharp</span>
             </div>
             <div class="project-links">
-              <a href="#" class="project-link">
+              <a href="https://github.com/farzanashaneez/aadhaar-ocr-system" class="project-link">
                 <i class="fab fa-github"></i> Code
               </a>
-              <a href="#" class="project-link">
+              <!-- <a href="#" class="project-link">
                 <i class="fas fa-external-link-alt"></i> Live Demo
-              </a>
+              </a> -->
             </div>
           </div>
         </div>
 
         <div class="project-card">
           <div class="project-image">
-            <i class="fas fa-comments"></i>
+            <i class="fas fa-images"></i>
           </div>
           <div class="project-content">
-            <h3 class="project-title">Real-time Chat Application</h3>
+            <h3 class="project-title">ImageApp - Image Management Solution</h3>
             <p class="project-description">
-              A real-time messaging application with group chats, file sharing, emoji support, and online status
-              indicators. Built with modern web technologies.
+              A comprehensive full-stack application with intuitive image organization, bulk upload functionality, interactive drag-and-drop reordering, and in-app image editing capabilities. Deployed with optimized performance configurations.
+              
             </p>
             <div class="project-tech">
-              <span class="tech-tag">React</span>
-              <span class="tech-tag">Socket.io</span>
-              <span class="tech-tag">Node.js</span>
               <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">React Beautiful DnD</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/farzanashaneez/Machine-Test" class="project-link">
+                <i class="fab fa-github"></i> Code
+              </a>
+              <!-- <a href="#" class="project-link">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a> -->
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <i class="fas fa-user-shield"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Mern-Auth - Admin Dashboard</h3>
+            <p class="project-description">
+              A comprehensive web application with separate user and admin interfaces featuring secure JWT authentication, role-based access control, interactive user profiles, and advanced admin dashboard with real-time search and CRUD operations.
+              <br/> <br/>
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Redux</span>
               <span class="tech-tag">JWT</span>
             </div>
             <div class="project-links">
-              <a href="#" class="project-link">
+              <a href="https://github.com/farzanashaneez/Mern-Auth" class="project-link">
                 <i class="fab fa-github"></i> Code
               </a>
-              <a href="#" class="project-link">
+              <!-- <a href="#" class="project-link">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a> -->
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <i class="fas fa-ice-cream"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Classic Alain Icecream Factory</h3>
+            <p class="project-description">
+              A visually engaging static website for a UAE-based ice cream company built with WordPress custom theming. Features responsive design, SEO optimizations including meta tags and schema markup for enhanced local search visibility.
+           <br/> 
+           <br/>
+         
+                      </p>
+            <div class="project-tech">
+              <span class="tech-tag">WordPress</span>
+              <span class="tech-tag">Custom Theming</span>
+              <span class="tech-tag">Responsive Design</span>
+              <span class="tech-tag">SEO Optimization</span>
+            </div>
+            <div class="project-links">
+              <a href="https://www.caic.ae" class="project-link">
                 <i class="fas fa-external-link-alt"></i> Live Demo
               </a>
             </div>
@@ -446,6 +453,9 @@
       </div>
     </div>
   </section>
+
+
+
 
   <!-- Contact Section -->
   <section id="contact" class="section" style="background: var(--bg);">
@@ -457,30 +467,27 @@
           want to say hello, feel free to reach out!
         </p>
         <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-bottom: 2rem;">
-          <a href="mailto:farzana@example.com"
+          <a href="mailto:farzanashaneez@gmail.com"
             style="display: flex; align-items: center; gap: 0.5rem; color: var(--accent4); text-decoration: none; font-weight: 600; transition: color 0.3s ease;">
             <i class="fas fa-envelope" style="font-size: 1.2rem;"></i>
-            farzana@example.com
+            farzanashaneez@gmail.com
           </a>
           <a href="tel:+1234567890"
             style="display: flex; align-items: center; gap: 0.5rem; color: var(--accent4); text-decoration: none; font-weight: 600; transition: color 0.3s ease;">
             <i class="fas fa-phone" style="font-size: 1.2rem;"></i>
-            +123 456 7890
+            +971 55 526 4659
           </a>
         </div>
         <div style="display: flex; justify-content: center; gap: 1.5rem;">
-          <a href="https://github.com/yourusername" target="_blank"
+          <a href="https://github.com/farzanashaneez" target="_blank"
             style="display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; background: var(--bg-alt); border-radius: 50%; color: var(--accent4); font-size: 1.5rem; text-decoration: none; transition: all 0.3s ease;">
             <i class="fab fa-github"></i>
           </a>
-          <a href="https://linkedin.com/in/yourusername" target="_blank"
+          <a href="hhttps://www.linkedin.com/in/farzana-shaneez-4792b7107/" target="_blank"
             style="display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; background: var(--bg-alt); border-radius: 50%; color: var(--accent4); font-size: 1.5rem; text-decoration: none; transition: all 0.3s ease;">
             <i class="fab fa-linkedin"></i>
           </a>
-          <a href="https://twitter.com/yourusername" target="_blank"
-            style="display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; background: var(--bg-alt); border-radius: 50%; color: var(--accent4); font-size: 1.5rem; text-decoration: none; transition: all 0.3s ease;">
-            <i class="fab fa-twitter"></i>
-          </a>
+        
         </div>
       </div>
     </div>
